@@ -10,7 +10,7 @@
   "dependencies": {
     "@actions/core": "^3.0.0",
     "fast-xml-parser": "^5.5.11",
-    "glob": "^14.0.0"
+    "glob": "^15.0.0"
   },
   "scripts": {
     "test": "vitest",
