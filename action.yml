@@ -249,7 +249,7 @@ runs:
 
     ### Optional SonarCloud
     - if: inputs.sonar_token != '' && steps.final_triggered.outputs.triggered == 'true' && inputs.language != 'java'
-      uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
+      uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9
       env:
         SONAR_TOKEN: ${{ inputs.sonar_token }}
       with:
